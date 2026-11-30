@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Make a Scanned PDF Searchable on iPhone and iPad | PDFReady</title>
+  <meta name="description" content="Make scanned PDFs searchable on iPhone and iPad with PDFReady on-device OCR. Create a separate copy without uploading your PDF to an online OCR service.">
+  <link rel="canonical" href="https://ranbyteapps.com/pdfready-ocr.html">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 920px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #0a66c2;
+    }
+
+    a:focus,
+    .button:focus {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: #0a66c2;
+      padding: 8px 12px;
+      border: 2px solid #0a66c2;
+      border-radius: 6px;
+      z-index: 1000;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+    }
+
+    .tagline {
+      color: #555;
+      font-size: 1.1rem;
+      margin-top: 0;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    .promise {
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 16px 0;
+      font-weight: 600;
+    }
+
+    .buttons {
+      margin: 18px 0 8px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0a66c2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 6px 8px 6px 0;
+      font-weight: 600;
+    }
+
+    .button.secondary {
+      background: #333;
+    }
+
+    .button.muted {
+      background: #666;
+    }
+
+    .button:hover,
+    .button:focus {
+      text-decoration: underline;
+    }
+
+    .platforms {
+      margin-top: 12px;
+    }
+
+    .platforms span {
+      display: inline-block;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 4px 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .feature-section {
+      margin-top: 18px;
+    }
+
+    .features {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .features li {
+      margin-bottom: 7px;
+    }
+
+    .note {
+      color: #666;
+      font-size: 0.95rem;
+      margin-top: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 28px;
+      padding-top: 16px;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .platform-grid .card { margin: 0; }
+    .platform-grid h3 { margin-top: 0; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .section-nav a { overflow-wrap: anywhere; }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 620px) {
+      .platform-grid { grid-template-columns: 1fr; }
+      body {
+        margin-top: 30px;
+      }
+
+      .button {
+        display: block;
+        text-align: center;
+        margin-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main id="main-content" tabindex="-1">
+    <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="pdfready.html">PDFReady</a> / Searchable PDFs</nav>
+    <h1>How to make a scanned PDF searchable on iPhone and iPad</h1>
+    <p class="tagline">Recognize text in scanned documents with on-device OCR, without uploading your PDF to an online service.</p>
+    <section class="card" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Can't search or select text in your PDF?</h2>
+      <p class="lead">A scanned document may look like an ordinary PDF, but its pages can be images rather than actual text. Searching for a word or selecting a sentence may not work until the text is recognized.</p>
+      <p>PDFReady for iPhone and iPad offers native on-device optical character recognition (OCR) to create a searchable PDF copy. It is designed for preparing documents for upload, submission and sharing, not for editing the contents of a PDF.</p>
+      <div class="promise">Your original PDF contents stay unchanged. OCR processing happens on your device.</div>
+      <div class="buttons"><a class="button" href="https://apps.apple.com/us/app/pdfready-by-ranbyte/id6829349725">Get PDFReady for iPhone and iPad</a></div>
+      <p class="note">OCR is an iOS/iPadOS feature. PDFReady for Windows does not currently offer searchable-copy creation.</p>
+    </section>
+    <nav class="section-nav" aria-label="On this page"><a href="#ocr">What is OCR?</a><a href="#steps">How to create a searchable copy</a><a href="#verify">Check the result</a><a href="#limits">Limitations</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a></nav>
+    <section class="card" id="ocr" aria-labelledby="ocr-heading">
+      <h2 id="ocr-heading">What does OCR do to a scanned PDF?</h2>
+      <p>OCR stands for optical character recognition. It recognizes characters in images so that software can treat recognized words as text. A searchable PDF can make it easier to find names, dates, reference numbers or other information in scanned paperwork.</p>
+      <div class="platform-grid">
+        <section class="card" aria-labelledby="before-heading"><h3 id="before-heading">Before OCR</h3><p>A scanned page may contain only an image of the printed words. A PDF viewer may be unable to search for or select those words.</p></section>
+        <section class="card" aria-labelledby="after-heading"><h3 id="after-heading">After OCR</h3><p>A searchable copy can contain recognized text that a compatible PDF viewer can search. Recognition accuracy depends on the document.</p></section>
+      </div>
+      <p>OCR can be useful for scanned letters, receipts, reports, printed forms and other documents. It does not make a scanned form fillable or turn the document into a word-processing file.</p>
+    </section>
+    <section class="card" id="steps" aria-labelledby="steps-heading">
+      <h2 id="steps-heading">Create a searchable PDF on iPhone or iPad</h2>
+      <ol class="features">
+        <li>Open PDFReady and choose <strong>Select PDF</strong>. Select the scanned PDF you want to prepare.</li>
+        <li>Run <strong>Check My PDF</strong> and review the inspection results.</li>
+        <li>Use the searchable-copy OCR option when available. Review any messages from PDFReady and allow the operation to complete.</li>
+        <li>Review the <strong>Work Summary</strong> and the current result. Use Undo or Go Back to Original if you need to reconsider changes.</li>
+        <li>Choose <strong>Save Final Copy</strong> to save a separate PDF when satisfied.</li>
+        <li>Open the saved PDF in a compatible viewer and search for a word you know appears in the scan. Check the result before sharing or submitting it.</li>
+      </ol>
+      <p>Start with a clear, upright scan whenever possible. If the original already contains usable searchable text, additional OCR may not be necessary.</p>
+    </section>
+    <section class="card" id="verify" aria-labelledby="verify-heading">
+      <h2 id="verify-heading">Check your searchable PDF before submitting it</h2>
+      <ul class="features">
+        <li>Search for several known words, including words on later pages.</li>
+        <li>Compare recognized names, dates and numbers against the visible original.</li>
+        <li>Check that every page is present and readable.</li>
+        <li>Confirm the saved file size and any other submission requirements.</li>
+      </ul>
+      <p>If you also need a smaller PDF, see <a href="pdfready-reduce-size.html">how to reduce PDF file size</a>. Recheck searchability after any later changes. Image-based compression or a <a href="pdfready-static-copy.html">static copy</a> may remove searchable text.</p>
+      <p>Keep your original scan for reference. Recognized text is not a substitute for reviewing important information in the original document.</p>
+    </section>
+    <section class="card" id="limits" aria-labelledby="limits-heading">
+      <h2 id="limits-heading">What OCR cannot guarantee</h2>
+      <p>OCR accuracy varies with image quality, resolution, orientation, contrast, typefaces and document content. Faint text, handwriting, unusual layouts or damaged scans may be difficult to recognize. Some words may be missed or recognized incorrectly.</p>
+      <p>A searchable PDF is not necessarily a fully accessible or tagged PDF. OCR is not a translation, redaction, digital-signature or document-editing tool. It does not guarantee acceptance by a particular submission system.</p>
+      <p>PDFReady may refuse a change rather than create a result it cannot safely verify. If an operation fails, review the message and retain the original.</p>
+    </section>
+    <section class="card" id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Searchable PDFs without cloud OCR processing</h2>
+      <p>PDFReady performs PDF processing and OCR locally on your iPhone or iPad. PDF contents are not uploaded to Ranbyte Apps LLC for recognition. You choose where to open and save documents; a location provided by a cloud storage service may synchronize according to that service's settings.</p>
+      <ul class="features"><li>No PDFReady account.</li><li>No ads or subscription.</li><li>No telemetry or cloud PDF processing.</li><li>Original PDF contents remain unchanged.</li></ul>
+      <p>Apple App Store services may be used for purchases and license checks. See our <a href="privacy.html">privacy policy</a> for details.</p>
+    </section>
+    <section class="card" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Two free final exports. No subscription.</h2>
+      <p>Download PDFReady free from the App Store. Your first two successful final exports are included. After that, unlock unlimited final exports for <strong>$4.99 once</strong> (U.S. price; local pricing may vary).</p>
+      <p>Checking PDFs, applying preparation steps, undoing changes, failures, refusals and cancellations before a successful save do not use an export. A successful Save Final Copy uses one export. Restore Purchases is supported.</p>
+    </section>
+    <section class="card" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      <h3>Can I search a scanned PDF without uploading it online?</h3><p>PDFReady for iPhone and iPad offers native OCR that processes the PDF on your device.</p>
+      <h3>Does PDFReady for Windows have OCR?</h3><p>No. The current Windows production interface may report that no selectable text was detected, but it does not offer OCR or searchable-copy creation. See <a href="pdfready.html">the PDFReady product page</a> for platform differences.</p>
+      <h3>Does OCR let me edit or fill out a scanned form?</h3><p>No. Recognizing text is different from editing page content or creating interactive form fields.</p>
+      <h3>Will a searchable copy meet my upload size limit?</h3><p>Not necessarily. Check the actual saved file size and use Reduce Size if appropriate. Not every PDF can meet every target, and image-based processing can affect searchability.</p>
+      <h3>What if some words are not recognized correctly?</h3><p>Review the visible original and try a clearer scan if available. Do not rely solely on recognized text for critical information.</p>
+      <h3>Does OCR replace the original?</h3><p>No. PDFReady prepares a working copy and saves a new final copy.</p>
+    </section>
+    <section class="card" aria-labelledby="download-heading">
+      <h2 id="download-heading">Get your PDF ready to submit</h2>
+      <p>Create searchable copies and prepare PDFs locally with PDFReady by Ranbyte.</p>
+      <div class="buttons"><a class="button" href="https://apps.apple.com/us/app/pdfready-by-ranbyte/id6829349725">Download for iPhone and iPad</a></div>
+      <p><a href="pdfready.html">Explore all PDFReady features</a>. Need help? Email <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a> or visit <a href="support.html">Support</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Footer">
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="grafiq.html">Grafiq</a> |
+        <a href="pdfready.html">PDFReady</a> |
+        <a href="support.html">Support</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="https://github.com/ranbyteapps">Ranbyte Apps GitHub</a>
+      </p>
+    </nav>
+    <p>© 2026 Ranbyte Apps LLC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
