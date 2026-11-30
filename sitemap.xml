@@ -1,121 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-    <loc>https://ranbyteapps.github.io/</loc>
+    <loc>https://ranbyteapps.com/</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/index.html</loc>
+    <loc>https://ranbyteapps.com/grafiq.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/grafiq.html</loc>
+    <loc>https://ranbyteapps.com/support.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/support.html</loc>
+    <loc>https://ranbyteapps.com/privacy.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/privacy.html</loc>
+    <loc>https://ranbyteapps.com/photo-splitter.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/photo-splitter.html</loc>
+    <loc>https://ranbyteapps.com/redaction.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/redaction.html</loc>
+    <loc>https://ranbyteapps.com/metadata.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/metadata.html</loc>
+    <loc>https://ranbyteapps.com/duplicate-images.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/duplicate-images.html</loc>
+    <loc>https://ranbyteapps.com/gif-tools.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/gif-tools.html</loc>
+    <loc>https://ranbyteapps.com/converter.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/converter.html</loc>
+    <loc>https://ranbyteapps.com/downscaler.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/downscaler.html</loc>
+    <loc>https://ranbyteapps.com/background-remover.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/background-remover.html</loc>
+    <loc>https://ranbyteapps.com/crop-studio.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/crop-studio.html</loc>
+    <loc>https://ranbyteapps.com/video-tools.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/video-tools.html</loc>
+    <loc>https://ranbyteapps.com/upscaler.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/upscaler.html</loc>
+    <loc>https://ranbyteapps.com/organizer.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/organizer.html</loc>
+    <loc>https://ranbyteapps.com/rename-files.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/rename-files.html</loc>
+    <loc>https://ranbyteapps.com/black-and-white.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/black-and-white.html</loc>
+    <loc>https://ranbyteapps.com/motion-effects.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/motion-effects.html</loc>
+    <loc>https://ranbyteapps.com/cinematic-slideshow.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/cinematic-slideshow.html</loc>
+    <loc>https://ranbyteapps.com/svg-tools.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/svg-tools.html</loc>
+    <loc>https://ranbyteapps.com/metadata-explorer.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/metadata-explorer.html</loc>
+    <loc>https://ranbyteapps.com/image-caption-overlay.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/image-caption-overlay.html</loc>
+    <loc>https://ranbyteapps.com/metadata-csv.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/metadata-csv.html</loc>
+    <loc>https://ranbyteapps.com/photo-archive-workflow.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/photo-archive-workflow.html</loc>
+    <loc>https://ranbyteapps.com/privacy-photo-cleanup.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/privacy-photo-cleanup.html</loc>
+    <loc>https://ranbyteapps.com/creator-video-toolbox.html</loc>
   </url>
-
   <url>
-    <loc>https://ranbyteapps.github.io/creator-video-toolbox.html</loc>
+    <loc>https://ranbyteapps.com/pdfready.html</loc>
   </url>
-
   <url>
-  <loc>https://ranbyteapps.com/pdfready.html</loc>
-</url>
-
+    <loc>https://ranbyteapps.com/pdfready-batch.html</loc>
+  </url>
+  <url>
+    <loc>https://ranbyteapps.com/pdfready-watch-folder.html</loc>
+  </url>
+  <url>
+    <loc>https://ranbyteapps.com/pdfready-verified-handoff.html</loc>
+  </url>
+  <url>
+    <loc>https://ranbyteapps.com/pdfready-reduce-size.html</loc>
+  </url>
+  <url>
+    <loc>https://ranbyteapps.com/pdfready-static-copy.html</loc>
+  </url>
+  <url>
+    <loc>https://ranbyteapps.com/pdfready-ocr.html</loc>
+  </url>
 </urlset>
