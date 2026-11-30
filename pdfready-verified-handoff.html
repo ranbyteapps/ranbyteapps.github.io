@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verified Handoff: Automate PDF Workflows on Windows | PDFReady</title>
+  <meta name="description" content="Integrate local PDF preparation into Windows workflows using PDFReady Verified Handoff, SHA-256 ready markers, PowerShell and controlled original-file handling.">
+  <link rel="canonical" href="https://ranbyteapps.com/pdfready-verified-handoff.html">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 920px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #0a66c2;
+    }
+
+    a:focus,
+    .button:focus {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: #0a66c2;
+      padding: 8px 12px;
+      border: 2px solid #0a66c2;
+      border-radius: 6px;
+      z-index: 1000;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+    }
+
+    .tagline {
+      color: #555;
+      font-size: 1.1rem;
+      margin-top: 0;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    .promise {
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 16px 0;
+      font-weight: 600;
+    }
+
+    .buttons {
+      margin: 18px 0 8px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0a66c2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 6px 8px 6px 0;
+      font-weight: 600;
+    }
+
+    .button.secondary {
+      background: #333;
+    }
+
+    .button.muted {
+      background: #666;
+    }
+
+    .button:hover,
+    .button:focus {
+      text-decoration: underline;
+    }
+
+    .platforms {
+      margin-top: 12px;
+    }
+
+    .platforms span {
+      display: inline-block;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 4px 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .feature-section {
+      margin-top: 18px;
+    }
+
+    .features {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .features li {
+      margin-bottom: 7px;
+    }
+
+    .note {
+      color: #666;
+      font-size: 0.95rem;
+      margin-top: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 28px;
+      padding-top: 16px;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .platform-grid .card { margin: 0; }
+    .platform-grid h3 { margin-top: 0; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .section-nav a { overflow-wrap: anywhere; }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 620px) {
+      .platform-grid { grid-template-columns: 1fr; }
+      body {
+        margin-top: 30px;
+      }
+
+      .button {
+        display: block;
+        text-align: center;
+        margin-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main id="main-content" tabindex="-1">
+    <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="pdfready.html">PDFReady</a> / Verified Handoff</nav>
+    <h1>Automate PDF workflows with Verified Handoff on Windows</h1>
+    <p class="tagline">Prepare completed PDFs automatically, with an explicit handoff from the system that produces them.</p>
+    <section class="card" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">A controlled workflow for incoming PDFs</h2>
+      <p class="lead">PDFReady Verified Handoff is a Watch Folder mode for scripts, document-generation systems and other controlled workflows. Instead of relying only on a file settling, it waits for a matching ready marker containing the SHA-256 hash of the finished PDF.</p>
+      <p>PDFReady checks the exact protected PDF revision against that marker, prepares a separate final copy using your selected rules and handles the untouched original according to the result.</p>
+      <div class="promise">Local processing. Explicit handoff. Protected original contents. No subscription.</div>
+      <div class="buttons"><a class="button" href="https://apps.microsoft.com/detail/9NWJ4RF5CLBQ">Get PDFReady for Windows</a> <a class="button secondary" href="pdfready-watch-folder.html">Explore Watch Folder</a></div>
+      <p class="note">Requires PDFReady for Windows 1.1 or later. Check the Microsoft Store for update availability. This feature is not available on iPhone or iPad. Watching runs only while the Watch Folder window is open and running.</p>
+    </section>
+    <nav class="section-nav" aria-label="On this page"><a href="#workflow">How it works</a><a href="#setup">Setup</a><a href="#marker">PowerShell marker</a><a href="#outcomes">Results</a><a href="#options">Preparation rules</a><a href="#pricing">Pricing</a><a href="#faq">Troubleshooting</a></nav>
+    <section class="card" id="workflow" aria-labelledby="workflow-heading">
+      <h2 id="workflow-heading">How Verified Handoff works</h2>
+      <ol class="features">
+        <li>The producing application writes a PDF and closes the finished file.</li>
+        <li>The producer creates a matching <code>.pdf.ready</code> marker containing the SHA-256 hash of that exact PDF revision.</li>
+        <li>PDFReady checks the marker against the protected snapshot it will process.</li>
+        <li>PDFReady applies the selected preparation rules and verifies the result before saving a final output.</li>
+        <li>After a successful save, the untouched original and marker move to Completed Originals. An authorized preparation refusal moves the pair to Needs Attention instead.</li>
+      </ol>
+      <p>A missing marker means the PDF waits. A malformed or mismatched marker leaves the files in Input for review without producing an output.</p>
+      <p class="note">The hash confirms that the bytes match the marker. It is not a digital signature, proof of identity, or authentication of the producing application.</p>
+    </section>
+    <section class="card" id="setup" aria-labelledby="setup-heading">
+      <h2 id="setup-heading">Set up Verified Handoff</h2>
+      <p>Create four separate, non-nested folders on supported local NTFS storage. Completed Originals and Needs Attention must be on the same drive as Input. For example:</p>
+      <pre><code>C:\PDFReady Watch\Incoming
+C:\PDFReady Watch\Ready
+C:\PDFReady Watch\Completed Originals
+C:\PDFReady Watch\Needs Attention</code></pre>
+      <ol class="features">
+        <li>Open PDFReady for Windows and choose <strong>Watch Folder</strong>.</li>
+        <li>Select <strong>Verified Handoff</strong>.</li>
+        <li>Set Input to Incoming, Output to Ready, and select the Completed Originals and Needs Attention folders.</li>
+        <li>Choose the requested preparation outcomes. Signed PDFs are skipped unless you opt to prepare copies of signed PDFs; preparation may invalidate signatures.</li>
+        <li>Choose <strong>Start Watching</strong>.</li>
+        <li>Have your producer place a completed PDF and its matching marker in Input. Review the output and results log.</li>
+      </ol>
+      <p>Use Stop Watching before changing settings. Active work stops at a safe point. Closing the Watch Folder window or quitting PDFReady stops watching.</p>
+    </section>
+    <section class="card" id="marker" aria-labelledby="marker-heading">
+      <h2 id="marker-heading">Create a SHA-256 ready marker with PowerShell</h2>
+      <p>For a PDF named <code>report.pdf</code>, the exact marker filename is <code>report.pdf.ready</code>. Create the marker only after the producer has finished writing and closed the PDF. The marker contains the SHA-256 hash of that finished revision.</p>
+      <h3>Example from PDFReady's Marker Format Help</h3>
+      <pre><code>$pdf = "C:\path\to\report.pdf"
+(Get-FileHash $pdf -Algorithm SHA256).Hash | Set-Content "$pdf.ready"</code></pre>
+      <p>Replace the example path with the actual completed PDF in your Input folder. Run the example only after the producing application has closed the file. It creates a marker alongside that PDF.</p>
+      <h3>Example using the folder layout above</h3>
+      <pre><code>$pdf = "C:\PDFReady Watch\Incoming\report.pdf"
+(Get-FileHash $pdf -Algorithm SHA256).Hash | Set-Content "$pdf.ready"</code></pre>
+      <p>Do not edit or rewrite a PDF after creating its marker. If the PDF changes, review the pair and create a new marker only for the exact finished revision you intend to hand off. Do not blindly regenerate a marker merely to bypass a mismatch.</p>
+      <p class="note">These examples create markers, not PDFs. Integrate the marker step after your own document-generation process completes. Keep the Input folder under appropriate local access controls.</p>
+    </section>
+    <section class="card" id="outcomes" aria-labelledby="outcomes-heading">
+      <h2 id="outcomes-heading">Where files go after processing</h2>
+      <h3>Successful preparation</h3>
+      <p>The final PDF is saved in Output. The original PDF and its marker move to Completed Originals without modifying the original PDF contents.</p>
+      <h3>Authorized preparation refusal</h3>
+      <p>If a PDF with a valid marker cannot be safely prepared, the untouched original and marker move to Needs Attention for review.</p>
+      <h3>Missing, malformed or mismatched marker</h3>
+      <p>A PDF without a marker waits in Input. A malformed or mismatched marker leaves both files in Input. No final copy is produced for that mismatch.</p>
+      <h3>Paused for unlock or recovery</h3>
+      <p>Waiting files remain in Input when the free allowance is exhausted. Recovery logic protects against duplicate output and export accounting after interrupted dispositions. If recovery pauses, leave the related PDFs, markers and outputs in place and follow the displayed guidance.</p>
+    </section>
+    <section class="card" id="options" aria-labelledby="options-heading">
+      <h2 id="options-heading">Choose your PDF preparation rules</h2>
+      <ul class="features">
+        <li><strong>Privacy Cleanup:</strong> Remove supported metadata; other information may remain.</li>
+        <li><strong>Normalize:</strong> Adjust page sizes to US Letter or A4.</li>
+        <li><strong>Create Static Copy:</strong> Create a verified non-interactive visual copy.</li>
+        <li><strong>Grayscale:</strong> Convert supported content to grayscale.</li>
+        <li><strong>Reduce Size:</strong> Try to meet 500 KB, 1 MB, 2 MB or a custom MB limit.</li>
+      </ul>
+      <p>PDFReady chooses a safe operation order. Static Copy, Grayscale and size reduction may require image-based output, which can lose selectable text or other document structure. Not every PDF supports every fix or size target. PDFReady may refuse an operation it cannot safely verify.</p>
+      <p>Watch saves a final copy even when an incoming PDF already meets the requested outcomes. Existing output files are protected by collision-safe naming.</p>
+    </section>
+    <section class="card" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Standard Watch or Verified Handoff?</h2>
+      <div class="platform-grid">
+        <section class="card" aria-labelledby="standard-heading"><h3 id="standard-heading">Standard Watch</h3><p>Best for manually copied or dropped completed PDFs. Waits for files to settle and checks for active writers. Originals remain in Input. Unchanged revisions may be reassessed after a restart or Stop/Start.</p><p><a href="pdfready-watch-folder.html">Standard Watch setup guide</a></p></section>
+        <section class="card" aria-labelledby="verified-heading"><h3 id="verified-heading">Verified Handoff</h3><p>Best for a controlled producer that can create a matching hash marker after completing a PDF. Requires that marker and moves authorized untouched originals and markers according to the result.</p></section>
+      </div>
+      <p>For existing sets of PDFs rather than ongoing arrivals, use <a href="pdfready-batch.html">Batch Prepare PDFs</a>.</p>
+    </section>
+    <section class="card" aria-labelledby="logs-heading">
+      <h2 id="logs-heading">Review results and export a CSV log</h2>
+      <p>Watch displays Time, Source, Result, Output, Final Size and Notes. Review Notes when a file is skipped, refused or left in Input. Session counts may differ from the actual number of files in your folders.</p>
+      <p>Export Log saves the current rows as CSV, including full paths and timestamps with local UTC offset. Check the CSV for private paths before sharing. Clear Log clears current rows and counts without deleting files or changing your free-export allowance.</p>
+    </section>
+    <section class="card" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Try two final exports free</h2>
+      <p>Unlock unlimited final exports for $4.99 once (U.S. price) through Microsoft Store. No subscription, account or ads.</p>
+      <p>Every successfully saved Watch output uses one export, including an already-compliant PDF. Failed or refused preparation and cancellation before a successful save do not use an export. At the limit, Watch pauses before the next output-producing job, leaving waiting PDFs and markers in Input. Choose Unlock Lifetime or Restore / Check Purchase, then explicitly choose Resume Watching.</p>
+      <p class="note">PDF contents, working copies and temporary files stay on your PC. Microsoft Store may be contacted for pricing, purchases and licensing. See our <a href="privacy.html">privacy policy</a>.</p>
+    </section>
+    <section class="card" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Troubleshooting Verified Handoff</h2>
+      <h3>Why is my PDF waiting?</h3><p>Check for the exact matching marker filename and hash. Make sure the producing program has closed the PDF. Watch retries transient file locks.</p>
+      <h3>What if the hash does not match?</h3><p>Both files remain in Input for review. Confirm which revision is intended before generating a marker for the exact finished PDF.</p>
+      <h3>Why are my folders rejected?</h3><p>Use separate, non-nested supported local NTFS folders. Keep Completed Originals and Needs Attention on the Input drive.</p>
+      <h3>What happens if Watch pauses for recovery?</h3><p>Leave related PDFs, markers and outputs in place. Try Resume Watching if offered. If the message remains, contact Support with the displayed information. Help → Copy Diagnostic Info copies diagnostic details to your clipboard for manual sharing.</p>
+      <h3>Does Verified Handoff run as a background Windows service?</h3><p>No. The Watch Folder window must remain open and running. Closing it or quitting PDFReady stops watching.</p>
+      <h3>Does a successful output guarantee acceptance by a submission portal?</h3><p>No. Check the receiving organization's requirements and review the final document. PDFReady addresses common problems but cannot guarantee acceptance.</p>
+    </section>
+    <section class="card" aria-labelledby="download-heading">
+      <h2 id="download-heading">Integrate PDF preparation into your Windows workflow</h2>
+      <p>Try PDFReady by Ranbyte Apps LLC. Prepare documents locally without a subscription.</p>
+      <div class="buttons"><a class="button" href="https://apps.microsoft.com/detail/9NWJ4RF5CLBQ">Download PDFReady for Windows</a> <a class="button secondary" href="pdfready.html">Back to PDFReady</a></div>
+      <p>Questions? Email <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a> or visit <a href="support.html">Support</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Footer">
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="grafiq.html">Grafiq</a> |
+        <a href="pdfready.html">PDFReady</a> |
+        <a href="support.html">Support</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="https://github.com/ranbyteapps">Ranbyte Apps GitHub</a>
+      </p>
+    </nav>
+    <p>© 2026 Ranbyte Apps LLC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
