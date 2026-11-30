@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PDFReady by Ranbyte Apps | Make Your PDF Ready to Submit</title>
-  <meta name="description" content="PDFReady is a local-first Windows utility that checks PDFs for common upload and submission problems, applies safe fixes to working copies, and saves a clean final copy without changing your original file.">
+  <title>PDFReady | PDF Compression, Forms & Batch Automation for Windows and iOS</title>
+  <meta name="description" content="Prepare PDFs for upload on Windows, iPhone and iPad. Reduce PDF size, flatten forms, and automate batch and watch folder workflows on Windows. Local processing, no subscription.">
+  <link rel="canonical" href="https://ranbyteapps.com/pdfready.html">
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -160,7 +161,26 @@
       font-size: 0.95rem;
     }
 
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .platform-grid .card { margin: 0; }
+    .platform-grid h3 { margin-top: 0; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .section-nav a { overflow-wrap: anywhere; }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 0.95rem;
+    }
     @media (max-width: 620px) {
+      .platform-grid { grid-template-columns: 1fr; }
       body {
         margin-top: 30px;
       }
@@ -178,179 +198,190 @@
 
   <main id="main-content">
     <h1>PDFReady</h1>
-    <p class="tagline">Make your PDF ready to submit.</p>
+    <p class="tagline">Get your PDF ready to submit.</p>
 
     <section class="card" aria-labelledby="pdfready-heading">
-      <h2 id="pdfready-heading">PDFReady by Ranbyte Apps</h2>
-
-      <p class="lead">
-        PDFReady checks your PDF for common upload and submission problems, recommends
-        safe fixes, and creates a clean working copy without changing your original file.
-      </p>
-
-      <p>
-        It is built for the moment when a website, portal, employer, school, government
-        agency, application system, or upload form needs a PDF that is ready to submit.
-      </p>
-
-      <div class="promise">
-        Check it. Fix it. Submit it. Your original PDF is never modified.
+      <h2 id="pdfready-heading">Fix common PDF problems without a full PDF editor</h2>
+      <p class="lead">PDF too large to upload? Need to submit a completed form or make page sizes consistent? PDFReady checks for common submission problems, applies the fixes you need where supported, and saves a new final copy.</p>
+      <p>Prepare documents on your iPhone, iPad or Windows PC. On Windows, batch preparation and Watch Folder automation in version 1.1 also help with recurring document workflows.</p>
+      <div class="promise">Your original PDF contents stay unchanged. No account. No ads. No subscription.</div>
+      <div class="platforms" aria-label="Platforms and pricing">
+        <span>Windows 10/11 (x64)</span>
+        <span>iPhone and iPad</span>
+        <span>2 successful final exports free</span>
+        <span>$4.99 lifetime unlock (US price)</span>
       </div>
-
-      <div class="platforms" aria-label="PDFReady platform and pricing">
-        <span>Windows 11</span>
-        <span>Windows x64</span>
-        <span>Two final exports free</span>
-        <span>$4.99 once for unlimited exports</span>
-        <span>No subscription</span>
+      <div class="buttons">
+        <a class="button" href="https://apps.microsoft.com/detail/9NDK62TNH50V">Get PDFReady for Windows</a>
+        <a class="button secondary" href="https://apps.apple.com/us/app/pdfready-by-ranbyte/id6829349725">Get PDFReady for iPhone and iPad</a>
       </div>
-
-      <p class="note">
-        PDFReady is preparing for Microsoft Store publication. The Store download link will be added when the listing is live.
-      </p>
+      <p class="note">Windows automation features described below require version 1.1. Check the Microsoft Store for update availability. Purchases are made through the respective platform stores.</p>
     </section>
 
-    <section class="card" aria-labelledby="why-heading">
-      <h2 id="why-heading">Uploading a PDF should not require becoming a PDF expert.</h2>
+    <nav class="card section-nav" aria-label="On this page">
+      <a href="#features-heading">PDF tools</a>
+      <a href="#platform-heading">Platform differences</a>
+      <a href="#workflow-heading">Prepare one PDF</a>
+      <a href="#batch-heading">Batch Prepare</a>
+      <a href="#watch-heading">Watch Folder</a>
+      <a href="#verified-heading">Verified Handoff</a>
+      <a href="#pricing-heading">Pricing</a>
+      <a href="#support-heading">Help and support</a>
+    </nav>
 
-      <p>
-        A document may look normal but still contain mixed page sizes, editable form fields,
-        metadata, oversized images, page rotation, annotations, or other characteristics that
-        can cause trouble with submission systems.
-      </p>
-
-      <p>
-        PDFReady checks for common problems, recommends practical fixes, and builds a
-        submission-ready working copy while preserving the original.
-      </p>
-
-      <p>
-        If a fix cannot be performed safely, PDFReady leaves the document alone instead of
-        risking damage.
-      </p>
-    </section>
-
-    <section class="feature-section" aria-labelledby="features-heading">
+    <section class="card" aria-labelledby="features-heading">
       <h2 id="features-heading">What PDFReady can help with</h2>
-
       <ul class="features">
-        <li><strong>Check your PDF:</strong> Find common file, page-size, metadata, form, and submission-readiness issues.</li>
-        <li><strong>Just Fix My PDF:</strong> Apply safe recommended fixes automatically.</li>
-        <li><strong>Target a file size:</strong> Try to reduce a PDF toward common upload limits.</li>
-        <li><strong>Normalize pages:</strong> Make mixed page dimensions consistent.</li>
-        <li><strong>Clean up metadata:</strong> Remove common PDF document metadata from a working copy.</li>
-        <li><strong>Flatten supported forms:</strong> Turn supported form fields and annotations into fixed page content.</li>
-        <li><strong>Create grayscale copies:</strong> Remove color when it is not needed.</li>
-        <li><strong>Safe working copies:</strong> Your original PDF is never modified.</li>
-        <li><strong>Undo or start over:</strong> Undo the last step or return to the original.</li>
-        <li><strong>Local processing:</strong> PDF contents stay on your PC.</li>
+        <li><strong>Check My PDF:</strong> Identify common upload and submission issues before saving a new copy.</li>
+        <li><strong>Reduce Size:</strong> Try to meet common upload limits such as 500 KB, 1 MB or 2 MB. Windows also offers custom targets.</li>
+        <li><strong>Flatten supported forms:</strong> Make supported interactive fields non-interactive while retaining visible values where safe.</li>
+        <li><strong>Create Static Copy:</strong> Create a non-interactive visual copy of completed or difficult PDFs, similar to printing to PDF.</li>
+        <li><strong>Normalize pages:</strong> Adjust page dimensions to US Letter or A4.</li>
+        <li><strong>Grayscale:</strong> Create a copy without color where supported.</li>
+        <li><strong>Privacy cleanup:</strong> Remove supported document metadata. Other information may remain; this is not complete forensic sanitization.</li>
+        <li><strong>Review and undo:</strong> Review completed changes, undo a step or return to the original before saving.</li>
       </ul>
+      <p class="note">Some fixes may use page images when a structure-preserving approach is not safe. This can remove selectable text, links, form behavior, bookmarks, tags and vector detail. PDFReady may refuse a change it cannot safely verify.</p>
+    </section>
+
+    <section aria-labelledby="platform-heading">
+      <h2 id="platform-heading">Choose the version that fits your workflow</h2>
+      <div class="platform-grid">
+        <section class="card" aria-labelledby="windows-heading">
+          <h3 id="windows-heading">PDFReady for Windows</h3>
+          <p>Prepare individual documents or handle repetitive PDF tasks on your PC.</p>
+          <ul class="features">
+            <li>Just Fix My PDF and requested-outcomes planning</li>
+            <li>Batch Prepare PDFs (1.1)</li>
+            <li>Watch Folder with Standard and Verified Handoff modes (1.1)</li>
+            <li>Batch and Watch results with CSV export</li>
+            <li>Static Copy and grayscale fallbacks for difficult documents (1.1)</li>
+          </ul>
+          <p class="note">Searchable-copy OCR is not available in the Windows production interface.</p>
+          <a class="button" href="https://apps.microsoft.com/detail/9NDK62TNH50V">Microsoft Store</a>
+        </section>
+        <section class="card" aria-labelledby="ios-heading">
+          <h3 id="ios-heading">PDFReady for iPhone and iPad</h3>
+          <p>Prepare a document for upload or sharing wherever you are, using a focused single-PDF workflow.</p>
+          <ul class="features">
+            <li>Check My PDF and individual fixes</li>
+            <li>Reduce Size, Static Copy, form flattening and page normalization</li>
+            <li>Grayscale and supported metadata cleanup</li>
+            <li>Native on-device OCR to create a searchable copy</li>
+            <li>Work Summary and Save Final Copy</li>
+          </ul>
+          <p class="note">Batch Prepare, Watch Folder and Verified Handoff are Windows features.</p>
+          <a class="button secondary" href="https://apps.apple.com/us/app/pdfready-by-ranbyte/id6829349725">Apple App Store</a>
+        </section>
+      </div>
     </section>
 
     <section class="card" aria-labelledby="workflow-heading">
-      <h2 id="workflow-heading">How it works</h2>
-
+      <h2 id="workflow-heading">How to prepare one PDF</h2>
       <ol class="features">
-        <li><strong>Select:</strong> Choose a PDF from your PC.</li>
-        <li><strong>Check:</strong> PDFReady reviews the document and recommends relevant fixes.</li>
-        <li><strong>Fix:</strong> Apply fixes individually or use Just Fix My PDF.</li>
-        <li><strong>Review:</strong> Undo changes or return to the original whenever needed.</li>
-        <li><strong>Save:</strong> Export the final copy when you are satisfied.</li>
+        <li>Choose <strong>Select PDF</strong>, then <strong>Check My PDF</strong>.</li>
+        <li>Review the inspection results and apply the fixes you need. On Windows, <strong>Just Fix My PDF</strong> can apply applicable recommendations; grayscale and size reduction can be requested separately.</li>
+        <li>On Windows, requested outcomes describe what the final PDF should satisfy. PDFReady chooses a safe order and may reduce size again if a later fix increases it.</li>
+        <li>Review the working copy and Work Summary. Undo a change or return to the original if needed.</li>
+        <li>Choose <strong>Save Final Copy</strong> and select a destination. On Windows, check pending or refused outcomes before saving; earlier completed fixes may still be included even if another outcome was not met.</li>
       </ol>
+      <p>Check My PDF cannot guarantee that a particular website will accept your document. Preparing a copy of a digitally signed PDF may invalidate its signatures.</p>
+    </section>
+
+    <section class="card" aria-labelledby="batch-heading">
+      <h2 id="batch-heading">Batch Prepare PDFs on Windows</h2>
+      <p>Apply the same preparation rules to multiple documents without opening each one separately. Available in Windows 1.1.</p>
+      <ol class="features">
+        <li>Choose <strong>Add PDFs</strong> or <strong>Add Folder</strong>. Folder selection adds PDFs from the top level only.</li>
+        <li>Select the desired outcomes: Privacy Cleanup, Normalize, Create Static Copy, Grayscale or Reduce Size.</li>
+        <li>Choose an output folder and select <strong>Start Batch</strong>.</li>
+        <li>Review the results and notes. Open the output folder or export the current log to CSV.</li>
+      </ol>
+      <p>PDFReady processes files one at a time and creates one final output per input only when all selected outcomes are met. Already-compliant inputs create no duplicate and use no export. A failure or refusal does not stop the rest of the batch. Existing output files are not overwritten, and canceling preserves saved outputs.</p>
+      <p class="note">Signed PDFs are skipped by default. Opting to prepare copies of signed PDFs may invalidate signatures in the copies.</p>
+    </section>
+
+    <section class="card" aria-labelledby="watch-heading">
+      <h2 id="watch-heading">Automatically prepare incoming PDFs with Watch Folder</h2>
+      <p>Windows 1.1 can monitor an input folder and prepare PDFs using your chosen rules. Useful for scanner output, recurring paperwork and repeat document workflows.</p>
+      <h3>Standard Watch</h3>
+      <ol class="features">
+        <li>Choose separate Input and Output folders on supported local NTFS storage.</li>
+        <li>Choose the preparation outcomes and select <strong>Start Watching</strong>.</li>
+        <li>Copy or drop completed PDFs into Input. PDFReady waits for each file to settle, checks for an active writer, and processes a private snapshot.</li>
+        <li>Review saved copies and results. Originals remain in Input.</li>
+      </ol>
+      <p>Standard Watch is best-effort: another application may reopen a file later. Unchanged revisions are skipped during the current session, but restarting PDFReady or stopping and starting Watch can reassess existing inputs and create numbered outputs.</p>
+      <p class="promise">Watch runs only while the Watch Folder window is open and watching. It is not a background service.</p>
+      <p class="note">Watch saves a final copy even if the input already meets the chosen outcomes. Each successful output uses one export. At the free-export limit, Watch pauses until you unlock or restore and explicitly select Resume Watching.</p>
+    </section>
+
+    <section class="card" aria-labelledby="verified-heading">
+      <h2 id="verified-heading">Verified Handoff for controlled Windows automation</h2>
+      <p>For workflows that generate PDFs automatically, Verified Handoff lets the producing process signal that a particular PDF revision is complete. PDFReady waits for a matching marker containing the exact SHA-256 hash of the finished PDF.</p>
+      <h3>Example: create a ready marker with PowerShell</h3>
+      <p>After the producing application has finished writing and closed the PDF, create its marker. For <code>report.pdf</code>, the marker must be named <code>report.pdf.ready</code>.</p>
+      <pre><code>$pdf = "C:\path\to\report.pdf"
+(Get-FileHash $pdf -Algorithm SHA256).Hash | Set-Content "$pdf.ready"</code></pre>
+      <ul class="features">
+        <li><strong>Successful preparation:</strong> A final copy is saved to Output; the untouched original and marker move to Completed Originals.</li>
+        <li><strong>Authorized preparation refusal:</strong> The original and marker move to Needs Attention.</li>
+        <li><strong>Missing marker:</strong> The PDF waits in Input.</li>
+        <li><strong>Malformed or mismatched marker:</strong> Both files remain in Input for review; no output is created.</li>
+      </ul>
+      <p>Use separate, non-nested folders on supported local NTFS storage. Completed Originals and Needs Attention must be on the same drive as Input. The hash verifies matching file contents; it is not a digital signature or proof of producer identity.</p>
+      <p class="note">If Watch pauses for recovery, leave the related PDFs, markers and outputs in place. Try Resume Watching if offered; contact Support if the issue remains.</p>
+    </section>
+
+    <section class="card" aria-labelledby="logs-heading">
+      <h2 id="logs-heading">Review batch and automation results</h2>
+      <p>Windows Batch and Watch show Time, Source, Result, Output, Final Size and Notes. Export Log saves the current rows to CSV, including full paths and timestamps. Clear Log removes current session rows and counts without deleting documents or changing your export allowance.</p>
+      <p class="note">Review CSV logs before sharing them because they can contain local file and folder paths.</p>
     </section>
 
     <section class="card" aria-labelledby="pricing-heading">
-      <h2 id="pricing-heading">Simple one-time pricing</h2>
-
-      <p>
-        Download PDFReady and use its checking and fixing tools.
-      </p>
-
-      <p>
-        Your first two successful final PDF exports are free. After that, unlock unlimited
-        final exports for $4.99 once through the Microsoft Store.
-      </p>
-
+      <h2 id="pricing-heading">Two free exports. One-time lifetime unlock.</h2>
+      <p>Download PDFReady free. Your first two successful final exports are free. After that, unlock unlimited final exports for $4.99 once (US price) through the store for your platform. Local prices may vary. No subscription.</p>
       <ul class="features">
-        <li>No subscription</li>
-        <li>No ads</li>
-        <li>No recurring fee</li>
+        <li>Single PDF: each successful Save Final Copy uses one export.</li>
+        <li>Windows Batch: each successfully saved final PDF uses one export; already-compliant inputs that create no output use none.</li>
+        <li>Windows Watch: each successfully saved output uses one export, including copies of already-compliant inputs.</li>
       </ul>
-
-      <p class="note">
-        Checking PDFs, applying fixes, undoing changes, failed operations, cancellations,
-        and safe refusals do not consume the free export allowance. Only a successful
-        Save Final Copy uses a free export.
-      </p>
+      <p>Checking, preparation, undo, failed or refused operations, cancellation before a successful save, and log actions do not consume exports. Restore Purchases on iOS or Restore / Check Purchase on Windows can check an existing purchase through the respective store.</p>
     </section>
 
     <section class="card" aria-labelledby="privacy-heading">
-      <h2 id="privacy-heading">Your PDFs stay on your PC.</h2>
-
-      <p>
-        PDFReady processes PDF contents locally on your Windows computer. Ranbyte Apps LLC
-        does not receive the contents of PDFs you open or process in PDFReady.
-      </p>
-
+      <h2 id="privacy-heading">Local processing. Your original contents protected.</h2>
+      <p>PDFReady processes PDF contents on your device. Ranbyte Apps LLC does not receive the contents of PDFs you open or process in the app.</p>
       <ul class="features">
-        <li>No account required</li>
-        <li>No ads</li>
-        <li>No subscription</li>
-        <li>No telemetry</li>
+        <li>No PDFReady account required</li>
+        <li>No ads, subscriptions, analytics or telemetry</li>
         <li>No cloud PDF processing</li>
+        <li>Changes are made to working copies, not the original PDF contents</li>
       </ul>
-
-      <p class="note">
-        Microsoft Store services may be used to verify the optional lifetime license.
-      </p>
-    </section>
-
-    <section class="card" aria-labelledby="safety-heading">
-      <h2 id="safety-heading">Built to protect the original</h2>
-
-      <p>
-        PDFReady never edits your source PDF in place. Every successful fix is applied to
-        a working copy.
-      </p>
-
-      <p>
-        You can undo the last operation or return to the original at any time.
-      </p>
-
-      <p>
-        PDFReady would rather leave a PDF unchanged than risk damaging it.
-      </p>
+      <p>Single-PDF preparation, Batch and Standard Watch leave source files in place. Verified Handoff may move an untouched, marker-authorized original as part of its workflow.</p>
+      <p class="note">Platform store services may be contacted for pricing, purchases and license checks. See our <a href="privacy.html">privacy policy</a>.</p>
     </section>
 
     <section class="card" aria-labelledby="limits-heading">
-      <h2 id="limits-heading">What PDFReady is not</h2>
-
-      <p>
-        PDFReady is not a full PDF editor, cloud PDF service, OCR product, electronic-signature
-        service, or Adobe Acrobat replacement.
-      </p>
-
-      <p>
-        It checks for common submission problems and applies safe fixes where supported. It
-        does not guarantee that every website will accept every PDF, that every form can be
-        flattened, or that every file can be compressed to every target size.
-      </p>
+      <h2 id="limits-heading">Built for preparation, not full PDF editing</h2>
+      <p>PDFReady is a focused utility, not a full PDF editor or electronic-signature service. It cannot guarantee every fix, every size target or acceptance by a particular submission portal.</p>
+      <p>Static Copy and other image-based fallbacks may lose interactive or searchable content. Grayscale and size reduction preserve structure where possible, but may need a visual fallback. If a trustworthy result cannot be verified, PDFReady may refuse the operation rather than create an unreliable copy.</p>
     </section>
 
     <section class="card" aria-labelledby="support-heading">
-      <h2 id="support-heading">Support</h2>
-
-      <p>
-        For support, questions, or feedback, contact:
-        <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a>
-      </p>
-
-      <p>
-        You can also visit the general
-        <a href="support.html">Ranbyte Apps support page</a>
-        or read the
-        <a href="privacy.html">privacy policy</a>.
-      </p>
+      <h2 id="support-heading">Help and support</h2>
+      <h3>Common questions</h3>
+      <p><strong>PDF is password protected?</strong> Open an unlocked copy if you have permission.</p>
+      <p><strong>Size reduction was refused?</strong> Try a larger size limit if the submission allows it.</p>
+      <p><strong>Watch is waiting for a marker?</strong> Create the matching marker only after the finished PDF is closed. Review any mismatched pair before recreating its marker.</p>
+      <p><strong>Watch paused for unlock?</strong> Unlock or restore from Watch, then choose Resume Watching.</p>
+      <p>Windows users can use Help &rarr; Copy Diagnostic Info and manually share the copied details with Support if needed. PDFReady does not upload this information.</p>
+      <p>Contact <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a> or visit the <a href="support.html">Ranbyte Apps support page</a>.</p>
+      <div class="buttons">
+        <a class="button" href="https://apps.microsoft.com/detail/9NDK62TNH50V">Download for Windows</a>
+        <a class="button secondary" href="https://apps.apple.com/us/app/pdfready-by-ranbyte/id6829349725">Download for iPhone and iPad</a>
+      </div>
     </section>
   </main>
 
