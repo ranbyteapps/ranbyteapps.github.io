@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Ranbyte Apps</title>
   <meta name="description" content="Privacy policy for Ranbyte Apps LLC, including Grafiq, PDFReady, and in-development apps. Ranbyte Apps builds practical tools with no ads, no unnecessary accounts, and local-first design where possible.">
+  <link rel="canonical" href="https://ranbyteapps.com/privacy.html">
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -105,7 +106,7 @@
 
   <main id="main-content">
     <h1>Ranbyte Apps Privacy Policy</h1>
-    <p class="muted">Effective date: October 13, 2026</p>
+    <p class="muted">Effective date: November 29, 2026</p>
 
     <section class="card" aria-labelledby="overview-heading">
       <h2 id="overview-heading">Overview</h2>
@@ -170,28 +171,87 @@
 
       <section aria-labelledby="pdfready-heading">
         <h3 id="pdfready-heading">PDFReady</h3>
-        <span class="status">Preparing for Microsoft Store</span>
+        <span class="status">Available for iPhone, iPad and Windows</span>
 
         <p>
-          PDFReady is a local-first Windows utility for checking PDFs, applying safe
-          fixes, and creating clean final copies for upload or submission.
+          PDFReady is a local-first utility for checking PDFs, applying supported fixes,
+          and creating separate final copies for upload, submission, or sharing.
         </p>
 
         <p>
-          PDFReady processes PDF contents locally on your Windows PC. Ranbyte Apps LLC
-          does not receive the contents of PDFs you open or process in PDFReady during
-          normal app use.
+          PDF contents are processed locally on your iPhone, iPad, or Windows PC.
+          On-device optical character recognition (OCR) on iPhone and iPad also runs locally.
+          Ranbyte Apps LLC does not receive the contents of PDFs you open or process in
+          PDFReady during normal app use.
         </p>
 
         <p>
-          PDFReady does not require an account, does not show ads, does not use telemetry,
-          and does not use cloud PDF processing. The Microsoft Store may be used to verify
-          the optional lifetime license.
+          PDFReady does not require a PDFReady account, show ads, collect analytics or
+          telemetry, or use cloud PDF processing. The applicable app store may be contacted
+          for pricing, purchases, restoring purchases, and license verification.
+        </p>
+
+        <h4>Local files and settings</h4>
+        <p>
+          PDFReady may create working copies, temporary files, final exports, and local
+          settings as part of normal operation. PDFReady does not overwrite the contents
+          of the original PDF. You choose where to save or share final copies.
+          If you select a file from, or save a copy to, a cloud-synced location, the
+          storage provider may download or synchronize that file according to its own
+          settings and privacy policy. This is separate from PDFReady's local processing.
+        </p>
+
+        <h4>Windows Batch Prepare and Watch Folder (version 1.1)</h4>
+        <p>
+          Batch Prepare processes selected PDFs locally and leaves source files in place.
+          Standard Watch processes private working copies of incoming PDFs and leaves
+          originals in the selected Input folder. Watching only runs while the Watch
+          Folder window is open and running.
         </p>
 
         <p>
-          PDFReady never modifies your original PDF in place. Fixes are applied to working
-          copies, and only a successful final export counts toward the free export allowance.
+          In Verified Handoff mode, PDFReady uses a matching local <code>.pdf.ready</code>
+          marker containing the PDF's SHA-256 hash to verify the exact file revision.
+          After a successful save, it can move the untouched original and its marker to
+          the configured Completed Originals folder. If a validly authorized PDF cannot
+          be safely prepared, it can move both to Needs Attention. Missing, malformed,
+          or mismatched markers do not authorize those moves. The original PDF contents
+          are not overwritten.
+        </p>
+
+        <h4>Logs and diagnostic information on Windows</h4>
+        <p>
+          Batch Prepare and Watch Folder display local results, including timestamps,
+          source and output paths, results, final sizes, and notes. If you choose Export
+          Log, PDFReady saves the current log rows to a CSV file in a location you select.
+          These files can reveal local file and folder paths. Review them before sharing.
+        </p>
+
+        <p>
+          Help &rarr; Copy Diagnostic Info copies app and Windows details, recent
+          operation information, appearance, and entitlement status to your clipboard.
+          PDFReady does not automatically upload this information. You decide whether
+          to share it with Support.
+        </p>
+
+        <h4>Export allowance and privacy cleanup</h4>
+        <p>
+          The first two successful final exports are free. Each successfully saved final
+          PDF uses one export, including successful Batch or Watch outputs on Windows.
+          Preparation steps, failed or refused operations, cancellations before a successful
+          save, and log exports do not consume the allowance. The optional lifetime unlock
+          is handled through the applicable app store.
+        </p>
+
+        <p>
+          Privacy Cleanup removes supported PDF document metadata. It is not a complete
+          forensic sanitization or redaction tool. Other information, including visible
+          document content, may remain in the exported PDF.
+        </p>
+
+        <p>
+          For more information about PDFReady's features and file handling, see the
+          <a href="pdfready.html">PDFReady product page</a>.
         </p>
       </section>
 
@@ -243,7 +303,7 @@
       <p>
         Ranbyte Apps prefers local processing when possible. For Grafiq, files are processed
         locally on your computer by default. For PDFReady, PDF contents are processed locally
-        on your Windows PC.
+        on your iPhone, iPad, or Windows PC.
       </p>
 
       <p>
@@ -324,11 +384,25 @@
       </p>
 
       <p>
-        PDFReady may use Microsoft Store services to verify the optional lifetime license.
+        PDFReady may use Apple App Store or Microsoft Store services, as applicable, for
+        pricing, purchases, restoring purchases, and license verification. PDF processing
+        itself does not use a cloud processing service.
       </p>
 
       <p>
         Ranbyte Apps does not use Grafiq or PDFReady network access for advertising or data harvesting.
+      </p>
+    </section>
+
+    <section aria-labelledby="website-privacy-heading">
+      <h2 id="website-privacy-heading">Website and External Services</h2>
+
+      <p>
+        Visiting ranbyteapps.com is separate from using our local apps. Website hosting
+        and network infrastructure providers may process standard connection and request
+        information, such as IP addresses and browser information, to deliver and secure
+        the website. External links, including app store and support resources, are
+        subject to the privacy practices of their respective providers.
       </p>
     </section>
 
