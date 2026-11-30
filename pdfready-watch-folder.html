@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatically Prepare PDFs with Watch Folder on Windows | PDFReady</title>
+  <meta name="description" content="Learn how to automatically compress and prepare incoming PDFs on Windows with PDFReady Watch Folder. Local processing, protected originals and no subscription.">
+  <link rel="canonical" href="https://ranbyteapps.com/pdfready-watch-folder.html">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 920px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #0a66c2;
+    }
+
+    a:focus,
+    .button:focus {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: #0a66c2;
+      padding: 8px 12px;
+      border: 2px solid #0a66c2;
+      border-radius: 6px;
+      z-index: 1000;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+    }
+
+    .tagline {
+      color: #555;
+      font-size: 1.1rem;
+      margin-top: 0;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    .promise {
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 16px 0;
+      font-weight: 600;
+    }
+
+    .buttons {
+      margin: 18px 0 8px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0a66c2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 6px 8px 6px 0;
+      font-weight: 600;
+    }
+
+    .button.secondary {
+      background: #333;
+    }
+
+    .button.muted {
+      background: #666;
+    }
+
+    .button:hover,
+    .button:focus {
+      text-decoration: underline;
+    }
+
+    .platforms {
+      margin-top: 12px;
+    }
+
+    .platforms span {
+      display: inline-block;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 4px 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .feature-section {
+      margin-top: 18px;
+    }
+
+    .features {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .features li {
+      margin-bottom: 7px;
+    }
+
+    .note {
+      color: #666;
+      font-size: 0.95rem;
+      margin-top: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 28px;
+      padding-top: 16px;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .platform-grid .card { margin: 0; }
+    .platform-grid h3 { margin-top: 0; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .section-nav a { overflow-wrap: anywhere; }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 0.95rem;
+    }
+    @media (max-width: 620px) {
+      .platform-grid { grid-template-columns: 1fr; }
+      body {
+        margin-top: 30px;
+      }
+
+      .button {
+        display: block;
+        text-align: center;
+        margin-right: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main id="main-content" tabindex="-1">
+    <nav aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="pdfready.html">PDFReady</a> / Watch Folder</nav>
+    <h1>Automatically prepare PDFs on Windows with Watch Folder</h1>
+    <p class="tagline">Set your preparation rules once, then let PDFReady prepare incoming PDFs while you work.</p>
+    <section class="card" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Spend less time preparing repetitive paperwork</h2>
+      <p class="lead">If you regularly scan paperwork, receive PDFs or prepare documents for upload, PDFReady Watch Folder can save you from opening and fixing every file individually. Choose an input folder, an output folder and the preparation options you need.</p>
+      <p>Standard Watch processes completed PDFs placed in the input folder, saves separate prepared copies and leaves the originals in place. PDF contents are processed locally on your PC.</p>
+      <div class="promise">Local PDF automation. Protected original contents. No account, ads or subscription.</div>
+      <div class="buttons"><a class="button" href="https://apps.microsoft.com/detail/9NWJ4RF5CLBQ">Get PDFReady for Windows</a> <a class="button secondary" href="pdfready.html">Explore PDFReady</a></div>
+      <p class="note">Requires PDFReady for Windows 1.1 or later. Check the Microsoft Store for update availability. Watch Folder is not available on iPhone or iPad. Watching runs only while the Watch Folder window is open and running.</p>
+    </section>
+    <nav class="section-nav" aria-label="On this page">
+      <a href="#setup">Setup</a><a href="#options">Preparation options</a><a href="#example">Scanner example</a><a href="#modes">Watch modes</a><a href="#results">Results and logs</a><a href="#pricing">Pricing</a><a href="#faq">Troubleshooting</a>
+    </nav>
+    <section class="card" id="setup" aria-labelledby="setup-heading">
+      <h2 id="setup-heading">How to set up Standard Watch</h2>
+      <p>Before starting, create separate, non-nested folders on supported local NTFS storage. Make sure you have access to both folders and can save files in Output. Check your submission requirements before selecting preparation rules.</p>
+      <p>For example, create these sibling folders on your PC:</p>
+      <pre><code>C:\PDFReady Watch\Incoming
+C:\PDFReady Watch\Ready</code></pre>
+      <ol class="features">
+        <li>Open PDFReady and choose <strong>Watch Folder</strong>.</li>
+        <li>Choose <strong>Standard</strong> watch mode.</li>
+        <li>Set Input to your Incoming folder and Output to your Ready folder.</li>
+        <li>Choose the requested outcomes for incoming PDFs. Signed PDFs are skipped by default; preparing copies of signed PDFs may invalidate their signatures.</li>
+        <li>Choose <strong>Start Watching</strong>.</li>
+        <li>Copy or drop a completed PDF into Input. PDFReady waits for the file to settle, checks for an active writer and processes a private copy.</li>
+        <li>Review the status, results log and saved output before using or submitting the prepared PDF. The original remains in Input.</li>
+      </ol>
+      <p>Choose <strong>Stop Watching</strong> to end the session and allow active work to stop safely. Change settings while stopped. Keep the window open and watching for incoming files to be processed.</p>
+    </section>
+    <section class="card" id="options" aria-labelledby="options-heading">
+      <h2 id="options-heading">Choose what happens to incoming PDFs</h2>
+      <ul class="features">
+        <li><strong>Privacy Cleanup:</strong> Remove supported document metadata. Other information may remain; this is not complete sanitization.</li>
+        <li><strong>Normalize:</strong> Adjust page dimensions to US Letter or A4.</li>
+        <li><strong>Create Static Copy:</strong> Make a verified, non-interactive visual copy. Page-image conversion may lose selectable text, links, form behavior, tags, bookmarks and vector detail.</li>
+        <li><strong>Grayscale:</strong> Convert supported content to grayscale, preserving text and vectors where possible. A verified raster fallback may produce image-based pages.</li>
+        <li><strong>Reduce Size:</strong> Try to meet a final size limit of 500 KB, 1 MB, 2 MB or Custom MB.</li>
+      </ul>
+      <p>PDFReady chooses the safe execution order and may refuse a change it cannot safely verify. Not every PDF can meet every size target or support every fix.</p>
+    </section>
+    <section class="card" id="example" aria-labelledby="example-heading">
+      <h2 id="example-heading">Example: automatically prepare scanned paperwork</h2>
+      <p>Suppose you scan documents throughout the day and need prepared copies for a portal with a 2 MB file-size limit.</p>
+      <ol class="features">
+        <li>Configure Standard Watch with separate Incoming and Ready folders.</li>
+        <li>Select Reduce Size and choose 2 MB. Add other outcomes only if required.</li>
+        <li>Start Watching. If your scanner software supports saving completed PDFs to a selected local folder, configure it to save there, or copy finished scans into Incoming yourself.</li>
+        <li>Continue scanning. Review each prepared copy and its final size in the log before uploading.</li>
+      </ol>
+      <p class="note">Standard Watch is best-effort: another program could reopen a PDF after it appears settled. For workflows requiring an explicit signal that a specific PDF revision is complete, use Verified Handoff with a compatible producer. This example does not guarantee compression or acceptance by a portal.</p>
+    </section>
+    <section class="card" id="modes" aria-labelledby="modes-heading">
+      <h2 id="modes-heading">Standard Watch or Verified Handoff?</h2>
+      <div class="platform-grid">
+        <section class="card" aria-labelledby="standard-heading">
+          <h3 id="standard-heading">Standard Watch</h3>
+          <p>For everyday completed PDFs copied or dropped into a folder. No marker file is required. Originals remain in Input.</p>
+          <p>Unchanged revisions are skipped during the current session. Stop/Start or restarting PDFReady can reassess existing files and create additional numbered outputs.</p>
+        </section>
+        <section class="card" aria-labelledby="verified-heading">
+          <h3 id="verified-heading">Verified Handoff</h3>
+          <p>For controlled workflows where a producer writes a matching <code>.pdf.ready</code> marker containing the exact PDF's SHA-256 hash after closing the finished PDF.</p>
+          <p>After a successful save, the untouched original and marker move to Completed Originals. A validly authorized PDF that cannot be safely prepared moves with its marker to Needs Attention. Missing or mismatched markers do not authorize processing.</p>
+        </section>
+      </div>
+      <p>Verified Handoff requires separate folders, with its original disposition folders on Input's drive. The hash matches file contents; it is not a digital signature or proof of producer identity. See the <a href="pdfready.html">PDFReady product page</a> for more information.</p>
+      <h3>What about a folder of PDFs I already have?</h3>
+      <p>Use <a href="pdfready-batch.html">Batch Prepare PDFs</a> for a one-time collection. Unlike Batch, Watch saves a final copy even when an input already meets the selected outcomes.</p>
+    </section>
+    <section class="card" id="results" aria-labelledby="results-heading">
+      <h2 id="results-heading">Monitor results and protect your originals</h2>
+      <p>Status shows the current file and stage. The results log includes Time, Source, Result, Output, Final Size and Notes. Review Notes for skipped, failed or refused files.</p>
+      <p>Existing outputs are preserved. If another output needs the same filename, PDFReady uses numbered names such as <code>report-2.pdf</code> and <code>report-3.pdf</code>. Saved and Needs Attention / failed counts describe the session, not necessarily all files on disk.</p>
+      <p><strong>Clear Log</strong> clears the displayed rows and counts without deleting PDFs, existing CSV files or changing the export allowance. Watching may continue. <strong>Export Log</strong> saves current rows to CSV, including full source and output paths and timestamps with the local UTC offset. Review those paths before sharing the CSV.</p>
+      <p>PDF processing, temporary files and working copies stay on your PC. PDFReady never overwrites original PDF contents. Standard Watch leaves originals in place; Verified Handoff can move untouched, marker-authorized originals.</p>
+    </section>
+    <section class="card" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Two free final exports, then $4.99 once</h2>
+      <p>The first two successful final exports are free. Unlock unlimited final exports with a one-time lifetime purchase of <strong>$4.99</strong> (U.S. price; Microsoft Store displays local pricing). No subscription.</p>
+      <p>Every successfully saved Watch output uses one export, including copies of already-compliant PDFs and repeated outputs after a restart. Failed or refused operations and cancellation before a successful save use none. Clearing or exporting the log uses none.</p>
+      <p>When the free allowance is exhausted, Watch pauses before the next output-producing job and leaves waiting files in Input. Choose <strong>Unlock Lifetime</strong> or <strong>Restore / Check Purchase</strong>, then explicitly choose <strong>Resume Watching</strong> after resolving the pause.</p>
+      <p class="note">Microsoft Store may be contacted for pricing, purchases and license checks. PDFReady does not upload PDF contents to Ranbyte Apps or collect telemetry.</p>
+    </section>
+    <section class="card" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions and troubleshooting</h2>
+      <h3>Does Watch Folder run in the background after I close PDFReady?</h3>
+      <p>No. Watching stops when you stop or close the Watch Folder window or quit PDFReady.</p>
+      <h3>Does Watch Folder process subfolders?</h3>
+      <p>Watch processes PDFs in the top level of Input. Use separate, non-nested local folders.</p>
+      <h3>Why was my PDF processed again?</h3>
+      <p>Standard Watch suppresses unchanged revisions during the current session only. Stop/Start or restarting can reassess existing files, producing numbered outputs and using an export for each successful save.</p>
+      <h3>Why is a PDF still waiting?</h3>
+      <p>It may still be in use. Let the copy finish or close the writing program; Watch retries transient locks. In Verified Handoff, a matching marker is required. Review mismatched pairs before creating a marker for the exact finished PDF.</p>
+      <h3>Why was preparation refused?</h3>
+      <p>PDFReady may be unable to verify a trustworthy result. Review Notes, check for password protection or signatures, and try a larger size limit only if your submission permits it. Signed PDFs are skipped by default. Preparing copies may invalidate signatures.</p>
+      <h3>What should I do if Watch pauses for recovery?</h3>
+      <p>Leave related PDFs, markers and outputs in place. Try Resume Watching if offered. If the pause remains, contact Support with the displayed information. Help → Copy Diagnostic Info copies diagnostic details to the clipboard for you to share manually.</p>
+      <h3>Will the resulting PDF always be accepted by a website?</h3>
+      <p>No. PDFReady helps address common submission problems, but cannot guarantee website acceptance. Review the final output and the receiving organization's requirements.</p>
+    </section>
+    <section class="card" aria-labelledby="download-heading">
+      <h2 id="download-heading">Make repetitive PDF preparation simpler</h2>
+      <p>Try PDFReady for Windows from Ranbyte Apps LLC.</p>
+      <div class="buttons"><a class="button" href="https://apps.microsoft.com/detail/9NWJ4RF5CLBQ">Download PDFReady for Windows</a> <a class="button secondary" href="pdfready.html">Back to PDFReady</a></div>
+      <p>Questions? Email <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a> or visit <a href="support.html">Support</a>.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Footer">
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="grafiq.html">Grafiq</a> |
+        <a href="pdfready.html">PDFReady</a> |
+        <a href="support.html">Support</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="https://github.com/ranbyteapps">Ranbyte Apps GitHub</a>
+      </p>
+    </nav>
+    <p>© 2026 Ranbyte Apps LLC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
