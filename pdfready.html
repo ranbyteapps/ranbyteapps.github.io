@@ -191,6 +191,25 @@
         margin-right: 0;
       }
     }
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #101923;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .video-start {
+      width: 100%; height: 100%; padding: 16px; border: 0;
+      background: #101923; color: #fff; font: inherit; cursor: pointer;
+      text-align: center;
+    }
+    .video-start strong { display: block; font-size: clamp(1.15rem, 4vw, 2rem); }
+    .video-start span { display: block; margin-top: 8px; }
+    .video-start:hover strong { text-decoration: underline; }
+    .video-start:focus-visible { outline: 3px solid #80c5ff; outline-offset: -6px; }
+    .video-frame[hidden] { display: none; }
   </style>
 </head>
 <body>
@@ -218,7 +237,21 @@
       <p class="note">Windows automation features described below require version 1.1. Check the Microsoft Store for update availability. Purchases are made through the respective platform stores.</p>
     </section>
 
+    <section class="card" aria-labelledby="video-heading">
+      <h2 id="video-heading">See PDFReady in action</h2>
+      <p>Watch our 84-second introduction to PDFReady for Windows, iPhone and iPad, including PDF preparation, batch processing and Watch Folder automation.</p>
+      <div class="video-frame" id="pdfready-video" hidden>
+        <button type="button" class="video-start" id="pdfready-play" aria-describedby="video-privacy">
+          <strong>&#9654; Play the PDFReady introduction</strong>
+          <span>1 minute 24 seconds</span>
+        </button>
+      </div>
+      <p class="note" id="video-privacy">The embedded video connects to YouTube only when you choose to play it. YouTube's privacy practices apply. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <p><a href="https://youtu.be/8oYNWs8LYPk">Watch the PDFReady introduction on YouTube</a>.</p>
+    </section>
+
     <nav class="card section-nav" aria-label="On this page">
+      <a href="#video-heading">Video introduction</a>
       <a href="#features-heading">PDF tools</a>
       <a href="#platform-heading">Platform differences</a>
       <a href="#workflow-heading">Prepare one PDF</a>
@@ -414,5 +447,23 @@
     </nav>
     <p>© 2026 Ranbyte Apps LLC. All rights reserved.</p>
   </footer>
+  <script>
+    (function () {
+      const container = document.getElementById('pdfready-video');
+      const button = document.getElementById('pdfready-play');
+      if (!container || !button) return;
+      button.addEventListener('click', function () {
+        const player = document.createElement('iframe');
+        player.title = 'PDFReady introduction for Windows, iPhone and iPad';
+        player.src = 'https://www.youtube-nocookie.com/embed/8oYNWs8LYPk?autoplay=1';
+        player.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+        player.setAttribute('allowfullscreen', '');
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+        container.replaceChildren(player);
+        player.focus();
+      }, { once: true });
+      container.hidden = false;
+    })();
+  </script>
 </body>
 </html>
