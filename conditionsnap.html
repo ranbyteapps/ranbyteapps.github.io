@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ConditionSnap | Photo Condition Reports for iPhone &amp; iPad</title>
+  <meta name="description" content="ConditionSnap is coming soon for iPhone and iPad. Organize rental, move-in, repair and loaned-item photos and notes, create PDF reports and keep local backups.">
+  <link rel="canonical" href="https://ranbyteapps.com/conditionsnap.html">
+  <meta property="og:title" content="ConditionSnap | Document the condition. Keep the details together.">
+  <meta property="og:description" content="Coming soon: organized personal photo condition reports, PDFs and backups for iPhone and iPad. Two PDF generations included; $4.99 one-time unlock (US).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ranbyteapps.com/conditionsnap.html">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 920px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: #0a66c2;
+    }
+
+    a:focus,
+    .button:focus {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: #fff;
+      color: #0a66c2;
+      padding: 8px 12px;
+      border: 2px solid #0a66c2;
+      border-radius: 6px;
+      z-index: 1000;
+      font-weight: 600;
+    }
+
+    .skip-link:focus {
+      left: 8px;
+    }
+
+    .tagline {
+      color: #555;
+      font-size: 1.1rem;
+      margin-top: 0;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 22px;
+      margin: 22px 0;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .lead {
+      font-size: 1.08rem;
+    }
+
+    .promise {
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 16px 0;
+      font-weight: 600;
+    }
+
+    .buttons {
+      margin: 18px 0 8px 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #0a66c2;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin: 6px 8px 6px 0;
+      font-weight: 600;
+    }
+
+    .button.secondary {
+      background: #333;
+    }
+
+    .button.muted {
+      background: #666;
+    }
+
+    .button:hover,
+    .button:focus {
+      text-decoration: underline;
+    }
+
+    .platforms {
+      margin-top: 12px;
+    }
+
+    .platforms span {
+      display: inline-block;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 4px 0;
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .feature-section {
+      margin-top: 18px;
+    }
+
+    .features {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .features li {
+      margin-bottom: 7px;
+    }
+
+    .note {
+      color: #666;
+      font-size: 0.95rem;
+      margin-top: 14px;
+    }
+
+    footer {
+      border-top: 1px solid #ddd;
+      margin-top: 28px;
+      padding-top: 16px;
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .platform-grid .card { margin: 0; }
+    .platform-grid h3 { margin-top: 0; }
+    .section-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .section-nav a { overflow-wrap: anywhere; }
+    @media (max-width: 620px) {
+      .platform-grid { grid-template-columns: 1fr; }
+      body {
+        margin-top: 30px;
+      }
+
+      .button {
+        display: block;
+        text-align: center;
+        margin-right: 0;
+      }
+    }
+
+    .status {
+      display: inline-block;
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 999px;
+      padding: 4px 10px;
+      margin: 4px 6px 12px 0;
+      font-size: 0.95rem;
+      color: #333;
+      font-weight: 600;
+    }
+    .notice {
+      background: #f1f4f8;
+      border: 1px solid #d8e0ea;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 20px 0;
+    }
+    .notice h2, .notice h3 { margin-top: 0; }
+    .notice p:last-child { margin-bottom: 0; }
+    .section-nav { margin-top: 16px; }
+    .section-nav a { padding: 4px 0; }
+    dl { margin: 16px 0; }
+    dt { font-weight: 600; margin-top: 12px; }
+    dd { margin: 4px 0 12px 0; }
+    li { margin-bottom: 6px; }
+    .card, main, footer { overflow-wrap: anywhere; }
+    @media (max-width: 400px) {
+      body { padding: 0 14px; }
+      .card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <main id="main-content">
+    <h1>ConditionSnap</h1>
+    <p class="tagline">Personal photo condition reports for iPhone and iPad.</p>
+
+    <section class="card" aria-labelledby="intro-heading">
+      <span class="status">Coming soon</span>
+      <h2 id="intro-heading">Document the condition. Keep the details together.</h2>
+      <p class="lead">Organize photos and notes for rentals, move-ins, repairs and loaned
+        belongings. Create PDF reports and keep backups of your records.</p>
+      <div class="platforms" aria-label="Platforms and pricing">
+        <span>iPhone &amp; iPad</span>
+        <span>iOS / iPadOS 18+</span>
+        <span>Two PDF generations included</span>
+        <span>$4.99 one-time unlock (US)</span>
+        <span>Local-first</span>
+        <span>No subscription</span>
+      </div>
+      <p>Free report creation, editing, photos and backups. Unlock unlimited new PDF
+        generations with one purchase. No separate ConditionSnap account or ads.</p>
+      <p class="note">ConditionSnap is not publicly available on the App Store yet.
+        This page describes the planned public release. Regional pricing may vary.</p>
+      <nav class="section-nav" aria-label="On this page">
+        <a href="#report-types">Report types</a>
+        <a href="#how-to">How to create a report</a>
+        <a href="#pdfs">PDFs</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#backups">Backups &amp; recovery</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">Support</a>
+      </nav>
+    </section>
+
+    <section class="notice" aria-labelledby="important-heading">
+      <h2 id="important-heading">Important Information</h2>
+      <p>ConditionSnap is designed to help you document conditions for personal record keeping.</p>
+      <p>It does not provide legal advice or guarantee that a report will be accepted as evidence.</p>
+    </section>
+
+    <section class="card" id="report-types" aria-labelledby="types-heading">
+      <h2 id="types-heading">Choose a report that fits your situation</h2>
+      <p>Start with one of seven report types. You can select suggested sections, skip them,
+        add your own, or change the report type later.</p>
+      <dl>
+        <dt>Move-In</dt>
+        <dd>Record a rental property's initial condition by room, appliance, wall, floor or existing damage.</dd>
+        <dt>Move-Out</dt>
+        <dd>Document final condition, remaining damage and cleaning before departure.</dd>
+        <dt>Vehicle / Equipment Rental</dt>
+        <dd>Organize photos of rental cars, moving trucks, machinery, tools, attachments and pickup or return condition.</dd>
+        <dt>Repair / Before &amp; After</dt>
+        <dd>Capture the condition before, during and after repairs, maintenance or improvements.</dd>
+        <dt>Loaned Item</dt>
+        <dd>Record the condition of borrowed or loaned belongings, included accessories and return notes.</dd>
+        <dt>Damage / Claim</dt>
+        <dd>Keep personal records of damage, wider context, labels, receipts and follow-up information.</dd>
+        <dt>Other</dt>
+        <dd>Build a custom report for a situation that does not fit the other categories.</dd>
+      </dl>
+      <p class="note">Suggested sections are organizational starting points, not professional
+        inspection checklists or guarantees that a report is complete.</p>
+    </section>
+
+    <section class="card" id="how-to" aria-labelledby="how-to-heading">
+      <h2 id="how-to-heading">How to create a photo condition report</h2>
+      <h3>1. Start a report</h3>
+      <ol>
+        <li>Open ConditionSnap. On first use, read the introductory information and tap Continue.</li>
+        <li>Tap <strong>New Proof Report</strong> or the add button.</li>
+        <li>Accept or edit the suggested title, enter an optional location or address, and choose a report type.</li>
+        <li>Use <strong>Include suggested sections</strong> to select starting sections, if helpful.</li>
+        <li>Tap <strong>Create</strong>. You can edit the report later.</li>
+      </ol>
+
+      <h3>2. Organize your sections</h3>
+      <p>Open the report. Add a new section, name it and add optional section notes.
+        Organize by room, item, vehicle area, component or repair stage. You can rename
+        sections, add more, or delete sections with confirmation.</p>
+      <p>For example, a rental-car report might include Exterior, Pickup condition
+        and Existing damage, with a separate photo note for each observation.</p>
+
+      <h3>3. Add photo notes</h3>
+      <ol>
+        <li>Open a section and tap <strong>Add Your First Photo Note</strong> or <strong>Add Photo Note</strong>.</li>
+        <li>Give the note a title and select a condition.</li>
+        <li>Add written observations. Attach a photo now or add photos later.</li>
+        <li>Tap <strong>Create</strong>.</li>
+      </ol>
+      <p>Choose Good, Worn, Scratched, Dented, Dirty, Damaged, Missing or Other.
+        These are your own descriptions; ConditionSnap does not automatically assess damage.</p>
+      <div class="notice" aria-label="Example photo note">
+        <p><strong>Example: rental car — passenger door</strong></p>
+        <p>Condition: Scratched. Notes: Approximately three inches long, below the door
+          handle. Attach a wide photo of the door and a close-up of the scratch, each
+          with a caption.</p>
+      </div>
+
+      <h3>4. Add, caption and review photographs</h3>
+      <ol>
+        <li>Open a photo note and tap <strong>Add Photo</strong>.</li>
+        <li>Choose <strong>Choose from Photo Library</strong> or <strong>Take Photo with Camera</strong>.</li>
+        <li>Review the selected photo, enter an optional caption and tap <strong>Save Photo</strong>.</li>
+        <li>Repeat for additional photographs. Open attached images to preview, zoom,
+          edit captions or review available creation information.</li>
+      </ol>
+      <p>Take a wide shot for context and a close-up for detail. Photograph relevant
+        labels and accessories where appropriate. Use captions for different angles,
+        review your photos before leaving, and avoid capturing unnecessary personal information.</p>
+    </section>
+
+    <section class="card" id="pdfs" aria-labelledby="pdfs-heading">
+      <h2 id="pdfs-heading">Prepare, preview and share a PDF</h2>
+      <p>Turn related photos, notes and captions into a readable PDF snapshot. Reports
+        contain searchable report text, numbered photographs, section headings, condition
+        labels, observations, dates and page numbers, with an optional cover page.
+        Searchable report text does not mean text inside photographs is recognized.</p>
+      <h3>Choose export options</h3>
+      <dl>
+        <dt>Layout</dt>
+        <dd><strong>Detailed (Recommended)</strong> gives photos more room. <strong>Compact</strong>
+          fits multiple photos per row when practical for fewer pages.</dd>
+        <dt>Paper Size</dt>
+        <dd>US Letter or A4. Choose the format suitable for your destination.</dd>
+        <dt>Include Cover Page</dt>
+        <dd>Include or omit a cover page.</dd>
+        <dt>Photo Quality</dt>
+        <dd>High for maximum detail and larger files; Balanced (Recommended) for good
+          detail with a reduced file size; Smaller File for easier sharing with reduced
+          fine detail. These options affect the PDF, not your original stored photographs.</dd>
+      </dl>
+      <h3>Prepare and preview</h3>
+      <ol>
+        <li>Open the report, check its Report Summary and review export options.</li>
+        <li>Edit the proposed filename if desired and tap <strong>Prepare &amp; Preview PDF</strong>.</li>
+        <li>Review any warnings and allow the PDF preparation to finish.</li>
+        <li>Check the page count and file size, then tap <strong>View Full PDF</strong> to review the document.</li>
+      </ol>
+      <p>Reports without photographs can be prepared; the app warns you before using an
+        included generation on one. If photos are missing or unreadable, you may be
+        offered the option to prepare the PDF with numbered placeholders. Review the
+        finished report before distributing it.</p>
+      <h3>Save to Files or share</h3>
+      <ol>
+        <li>Choose <strong>Export PDF</strong> or <strong>Export Saved PDF</strong>.</li>
+        <li>In the Apple share sheet, choose <strong>Save to Files</strong> and a local destination
+          such as On My iPhone or On My iPad, or choose a compatible sharing app.</li>
+        <li>Complete the save or share action. Open the destination to verify the file
+          is present and readable.</li>
+      </ol>
+      <p>For Google Drive, choose Drive directly from the share sheet, select Upload,
+        optionally tap the filename to rename it, and verify the completed upload.
+        Available destinations depend on your device and installed apps. Saving through
+        a cloud Files provider may not appear immediately.</p>
+      <p>Saving or sharing a PDF creates a separate copy outside ConditionSnap. Editing
+        the report does not update that copy, and removing a prepared PDF does not delete it.</p>
+    </section>
+
+    <section class="card" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Clear pricing — start free, pay once</h2>
+      <p>The planned public release is free to download, with no subscription or recurring
+        application fee. Regional App Store prices may vary from the U.S. price.</p>
+      <div class="platform-grid">
+        <section class="card" aria-labelledby="free-heading">
+          <h3 id="free-heading">Free version</h3>
+          <p class="lead"><strong>Two new PDF generations included</strong></p>
+          <ul class="features">
+            <li>Create and edit reports without a paid report limit.</li>
+            <li>Add sections, notes, multiple photos and captions.</li>
+            <li>Export and import backups, including separate-copy recovery.</li>
+            <li>Use all PDF layouts and quality settings for your two included generations.</li>
+            <li>Reopen and share retained free PDFs.</li>
+          </ul>
+        </section>
+        <section class="card" aria-labelledby="lifetime-heading">
+          <h3 id="lifetime-heading">Lifetime Access</h3>
+          <p class="lead"><strong>$4.99 USD — one-time purchase</strong></p>
+          <ul class="features">
+            <li>Unlimited new PDF generations.</li>
+            <li>All free report, photo and backup features remain available.</li>
+            <li>No subscription or separate ConditionSnap account.</li>
+          </ul>
+          <p class="note">The app displays the localized App Store price when available.
+            Actual capacity depends on device storage and other resources.</p>
+        </section>
+      </div>
+
+      <h3>What counts as one of the two included generations?</h3>
+      <p><strong>Each successful new PDF preparation uses one included generation.</strong>
+        Preparing a changed report or choosing new export settings and successfully
+        preparing another PDF uses another generation. Failed or cancelled preparation
+        before successful completion does not consume one.</p>
+      <p>Previewing, renaming and sharing an existing retained free PDF do not use another
+        generation. Cancelling the share sheet after successful preparation does not refund
+        the generation; reopen the saved PDF and share it again. The allowance is not per
+        report or per month, and deleting a report does not restore spent generations.</p>
+      <h3>What happens after both are used?</h3>
+      <p>Keep creating and editing reports, managing photos, making backups and
+        recovering earlier versions for free. Lifetime Access is needed only to prepare
+        additional new PDFs.</p>
+      <h3>Keep important PDFs</h3>
+      <p>The two successful free PDFs are retained independently, while their associated
+        reports and local app data remain available. When a report or its settings differ,
+        the retained PDF is an earlier snapshot. Use <strong>View Saved PDF</strong> or
+        <strong>Export Saved PDF</strong>. Deleting its report also removes its saved free PDFs.</p>
+      <p>With Lifetime Access, the app keeps one temporary prepared unlocked PDF during
+        the current session. Preparing another unlocked PDF replaces it; retained free
+        PDFs stay separate. Save important PDFs to a destination you control.</p>
+      <h3>Unlock or restore Lifetime Access</h3>
+      <p>Open Purchase Status or Help &amp; About, review the localized price and tap
+        <strong>Unlock Lifetime Access</strong>. Complete the Apple purchase process.
+        If you already purchased, use the same Apple Account and tap <strong>Restore
+        Purchase</strong>, completing any required Apple authentication. Restoring the
+        purchase does not restore reports or photographs.</p>
+    </section>
+
+    <section class="card" id="backups" aria-labelledby="backups-heading">
+      <h2 id="backups-heading">Back up your records and recover earlier versions</h2>
+      <p>Backup creation, import and separate-copy recovery are free and do not use
+        PDF allowances. There is no developer-operated cloud backup service.</p>
+      <div class="notice" aria-labelledby="backup-warning-heading">
+        <h3 id="backup-warning-heading">Keep backups private</h3>
+        <p>Backups are unencrypted. They include private report details and stored
+          photo files, including photos no longer attached to reports. Photo files
+          may contain original capture dates, camera information and GPS locations.
+          Choose a secure, private location and review what you share.</p>
+      </div>
+      <h3>Export a backup</h3>
+      <ol>
+        <li>Open <strong>Help &amp; About</strong> and scroll to <strong>Local Backup</strong>.</li>
+        <li>Review the privacy warning, edit the filename if desired and tap <strong>Export Backup</strong>.</li>
+        <li>Choose a trusted destination through the Apple share sheet and complete the save.</li>
+        <li>Check the saved file at the destination. Use Import Backup to verify ConditionSnap can read it.</li>
+      </ol>
+      <p>Keep more than one dated backup, especially before major changes, device replacement
+        or app removal. Separately save completed PDFs: report backups do not contain
+        retained free PDFs, temporary unlocked PDFs, purchase ownership or allowance
+        counters.</p>
+      <h3>Import a backup</h3>
+      <ol>
+        <li>Open <strong>Help &amp; About</strong>, then <strong>Local Backup</strong>.</li>
+        <li>Tap <strong>Import Backup</strong> and choose the backup file.</li>
+        <li>Wait while the app checks the backup and photos. Review the results in
+          <strong>Review Backup</strong>.</li>
+        <li>Select different report versions to recover if needed, then tap
+          <strong>Import</strong>. You can cancel review without applying changes.</li>
+        <li>Review the import summary and open the recovered reports.</li>
+      </ol>
+      <p>Import adds missing reports and skips unchanged reports. Different versions of
+        existing reports are skipped by default unless you select <strong>Restore as
+        Separate Copy</strong>.</p>
+      <h3>Example: recover a deleted section without replacing newer work</h3>
+      <p>Suppose you backed up a report called Borrowed Tools, then deleted its
+        Accessories Included section and made other edits. To recover the earlier
+        version, import the backup, select Restore as Separate Copy for Borrowed
+        Tools, then confirm the import. The earlier report appears as
+        <strong>Borrowed Tools (Recovered)</strong> while your current report stays intact.</p>
+      <p>The app recognizes unchanged previously recovered versions to help avoid
+        duplicates. Recovery requires a valid backup containing the data; it cannot
+        recreate missing photo data or automatically merge individual sections.
+        Backup import does not replace your entire app or synchronize devices.</p>
+    </section>
+
+    <section class="card" id="privacy" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Your reports, your choice of where to share</h2>
+      <ul class="features">
+        <li><strong>Local-first:</strong> ConditionSnap stores reports and photo copies
+          on your device, without uploading them to Ranbyte Apps LLC or a ConditionSnap
+          cloud service during normal use. No separate account, app-managed advertising,
+          analytics or tracking.</li>
+        <li><strong>Apple services:</strong> Apple's photo picker provides your selected
+          photos. Photos may come from iCloud, device backups may include app data
+          and retained PDFs, and the App Store handles purchase and entitlement checks.</li>
+        <li><strong>Photo metadata:</strong> stored copies and backups may include
+          capture details and GPS coordinates. Dates within reports are not independently
+          verified; optional locations are entered manually.</li>
+        <li><strong>PDF metadata:</strong> current generation includes protections intended
+          to reduce embedded original photo metadata, but does not guarantee complete
+          removal. Older PDFs may contain hidden photo locations, even when shared again.</li>
+        <li><strong>External copies:</strong> a recipient or storage provider you choose
+          handles files under its own policies. Review photos, addresses, captions,
+          dates and embedded metadata before sharing.</li>
+        <li><strong>Deletion:</strong> removing records may leave stored photo files
+          on the device or in backups. Deleting the app may remove local app data;
+          verify an external backup first and save any important PDFs separately.</li>
+      </ul>
+      <p>Read the <a href="privacy.html#photo-reports-heading">ConditionSnap app-specific
+        privacy policy</a> for details.</p>
+    </section>
+
+    <section class="card" id="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      <h3>When can I download ConditionSnap?</h3>
+      <p>ConditionSnap is coming soon to the App Store for iPhone and iPad running
+        iOS or iPadOS 18 or later. Public availability has not yet been confirmed.</p>
+      <h3>Can I create more than two reports?</h3>
+      <p>Yes. The two included generations apply to new PDFs, not reports, photos
+        or backups. Practical capacity depends on the device's resources.</p>
+      <h3>Can I add several photos to one observation?</h3>
+      <p>Yes. A photo note can contain multiple photos with individual captions.
+        Add new ones with the camera or select existing photos using Apple's photo picker.</p>
+      <h3>Can I change a report after preparing a PDF?</h3>
+      <p>Yes. The existing PDF remains a snapshot of the earlier report and options.
+        Prepare a new PDF when you want the updated version; this uses a free
+        generation if available or requires Lifetime Access.</p>
+      <h3>Do I lose my reports after using both PDF generations?</h3>
+      <p>No. Report editing, photos and backups remain free. You can still reopen
+        and share retained free PDFs while the associated reports and app data remain available.</p>
+      <h3>What if a photo is unavailable?</h3>
+      <p>Review the warning and the note's attachments. Reattach a photo you still
+        have or import an earlier backup if it contains the desired photo. If you
+        choose to proceed with PDF preparation, numbered placeholders can indicate
+        unavailable photographs.</p>
+      <h3>Can I recover a completely deleted report?</h3>
+      <p>Yes, if a valid backup contains the report. Import it to add the missing report.
+        To recover an older version of a report you still have, choose Restore as Separate Copy.</p>
+      <h3>What happens if I delete ConditionSnap or change devices?</h3>
+      <p>Local records may be removed or unavailable. Save a verified external
+        backup and important PDFs before deleting the app or changing devices. Import
+        the backup to recover the reports. Use the same Apple Account to restore
+        Lifetime Access separately.</p>
+      <h3>Can I use cloud storage?</h3>
+      <p>You can choose compatible sharing destinations, such as iCloud Drive or Google
+        Drive, if available. Verify that your file reached the intended destination.
+        ConditionSnap does not automatically synchronize your reports between devices.</p>
+      <h3>Are there subscriptions or accounts?</h3>
+      <p>No ConditionSnap account or subscription is required. Lifetime Access is a
+        one-time App Store purchase; Apple handles purchase ownership.</p>
+      <h3>Can I use a report as legal evidence?</h3>
+      <p>ConditionSnap is designed to help you document conditions for personal record keeping.</p>
+      <p>It does not provide legal advice or guarantee that a report will be accepted as evidence.</p>
+    </section>
+
+    <section class="card" id="support" aria-labelledby="support-heading">
+      <h2 id="support-heading">Support &amp; accessibility</h2>
+      <p>For questions or help, contact <a href="mailto:support@ranbyteapps.com">support@ranbyteapps.com</a>
+        or visit <a href="support.html#conditionsnap-help-heading">ConditionSnap support</a>.
+        Include your device, OS and app version if known, the step you were trying
+        and any error message. Avoid sending sensitive images, addresses, reports
+        or backups unless necessary and you are comfortable sharing them.</p>
+      <p>If you have difficulty using any part of the app or website, please describe
+        the page, app feature and issue so we can review it.</p>
+      <p><a href="index.html">Back to Ranbyte Apps</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="grafiq.html">Grafiq</a> |
+        <a href="pdfready.html">PDFReady</a> |
+        <a href="conditionsnap.html" aria-current="page">ConditionSnap</a> |
+        <a href="support.html">Support</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="https://github.com/ranbyteapps">Ranbyte Apps GitHub</a>
+      </p>
+    </nav>
+    <p>© 2026 Ranbyte Apps LLC. All rights reserved.</p>
+  </footer>
+</body>
+</html>
